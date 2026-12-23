@@ -1,6 +1,6 @@
 # WhatsApp Reminders for Kimai
 
-Two things go missing in every time sheet: the timer that nobody stopped, and the day that nobody filled in. This plugin tells the person on WhatsApp, while they still remember, from your own business number.
+Two things go wrong in every time sheet: the timer that nobody stopped, and the day that nobody filled in. This plugin tells the person on WhatsApp, while they still remember, from your own business number.
 
 - **A timer that was left running**: one message for each timer, once it has run for ten hours, or as many as you choose.
 - **A working day without any time**: one message on the next working day, at an hour you choose.
