@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="es" datatype="plaintext" original="messages.en.xlf">
+    <body>
+      <trans-unit id="whatsapp_reminders.title" resname="whatsapp_reminders.title">
+        <source>whatsapp_reminders.title</source>
+        <target>Recordatorios por WhatsApp</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.provider" resname="whatsapp_reminders.provider">
+        <source>whatsapp_reminders.provider</source>
+        <target>Enviar a través de</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.provider_help" resname="whatsapp_reminders.provider_help">
+        <source>whatsapp_reminders.provider_help</source>
+        <target>Su propio número de WhatsApp Business, directamente en Meta o en su cuenta de ArabyBot.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.token" resname="whatsapp_reminders.token">
+        <source>whatsapp_reminders.token</source>
+        <target>Token de acceso</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.token_help" resname="whatsapp_reminders.token_help">
+        <source>whatsapp_reminders.token_help</source>
+        <target>El token permanente de un usuario del sistema en Meta, o una clave de envío de ArabyBot. No se vuelve a mostrar. Déjelo vacío para conservar el guardado.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.phone_number_id" resname="whatsapp_reminders.phone_number_id">
+        <source>whatsapp_reminders.phone_number_id</source>
+        <target>ID del número de teléfono</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.phone_number_id_help" resname="whatsapp_reminders.phone_number_id_help">
+        <source>whatsapp_reminders.phone_number_id_help</source>
+        <target>Solo para Meta: el ID del número en WhatsApp Manager, no el número en sí.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.template" resname="whatsapp_reminders.template">
+        <source>whatsapp_reminders.template</source>
+        <target>Nombre de la plantilla</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.template_help" resname="whatsapp_reminders.template_help">
+        <source>whatsapp_reminders.template_help</source>
+        <target>Una plantilla aprobada por Meta, con dos variables: el nombre de la persona y el recordatorio.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.template_language" resname="whatsapp_reminders.template_language">
+        <source>whatsapp_reminders.template_language</source>
+        <target>Idioma de la plantilla</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.template_language_help" resname="whatsapp_reminders.template_language_help">
+        <source>whatsapp_reminders.template_language_help</source>
+        <target>Su código, tal como se aprobó: en, en_US, es, ar. Los recordatorios se escriben en este idioma.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.timer_hours" resname="whatsapp_reminders.timer_hours">
+        <source>whatsapp_reminders.timer_hours</source>
+        <target>Horas antes de avisar de un cronómetro en marcha</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.timer_hours_help" resname="whatsapp_reminders.timer_hours_help">
+        <source>whatsapp_reminders.timer_hours_help</source>
+        <target>De cada cronómetro se avisa una sola vez.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.day_hour" resname="whatsapp_reminders.day_hour">
+        <source>whatsapp_reminders.day_hour</source>
+        <target>Hora del recordatorio de un día vacío</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.day_hour_help" resname="whatsapp_reminders.day_hour_help">
+        <source>whatsapp_reminders.day_hour_help</source>
+        <target>De 7 a 21, en la zona horaria de cada persona, el siguiente día laborable.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.weekdays" resname="whatsapp_reminders.weekdays">
+        <source>whatsapp_reminders.weekdays</source>
+        <target>Días laborables</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.weekdays_help" resname="whatsapp_reminders.weekdays_help">
+        <source>whatsapp_reminders.weekdays_help</source>
+        <target>Para personas sin contrato en Kimai. Para las demás decide el contrato.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.number" resname="whatsapp_reminders.number">
+        <source>whatsapp_reminders.number</source>
+        <target>Número de WhatsApp</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.number_help" resname="whatsapp_reminders.number_help">
+        <source>whatsapp_reminders.number_help</source>
+        <target>Con el código del país, por ejemplo +34 612 34 56 78. Los recordatorios llegan entre las 7:00 y las 22:00 de su zona horaria.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.number_wrong" resname="whatsapp_reminders.number_wrong">
+        <source>whatsapp_reminders.number_wrong</source>
+        <target>Escriba el número completo con el código del país, por ejemplo +34 612 34 56 78.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.timer" resname="whatsapp_reminders.timer">
+        <source>whatsapp_reminders.timer</source>
+        <target>Recordarme por WhatsApp un cronómetro que dejé en marcha</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.timer_help" resname="whatsapp_reminders.timer_help">
+        <source>whatsapp_reminders.timer_help</source>
+        <target>Una vez por cronómetro, cuando lleva demasiado tiempo en marcha.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.day" resname="whatsapp_reminders.day">
+        <source>whatsapp_reminders.day</source>
+        <target>Recordarme por WhatsApp un día laborable sin tiempo registrado</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.day_help" resname="whatsapp_reminders.day_help">
+        <source>whatsapp_reminders.day_help</source>
+        <target>Una vez, el siguiente día laborable.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.message.timer" resname="whatsapp_reminders.message.timer">
+        <source>whatsapp_reminders.message.timer</source>
+        <target>su cronómetro lleva %duration% horas en marcha (%work%). Deténgalo o corríjalo si lo olvidó.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.message.day" resname="whatsapp_reminders.message.day">
+        <source>whatsapp_reminders.message.day</source>
+        <target>no se registró tiempo el %date%. Añádalo mientras lo recuerde.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.message.test" resname="whatsapp_reminders.message.test">
+        <source>whatsapp_reminders.message.test</source>
+        <target>esto es una prueba. Los recordatorios de Kimai llegarán aquí.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

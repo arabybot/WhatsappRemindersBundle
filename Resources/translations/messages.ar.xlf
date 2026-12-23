@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="ar" datatype="plaintext" original="messages.en.xlf">
+    <body>
+      <trans-unit id="whatsapp_reminders.title" resname="whatsapp_reminders.title">
+        <source>whatsapp_reminders.title</source>
+        <target>تذكيرات واتساب</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.provider" resname="whatsapp_reminders.provider">
+        <source>whatsapp_reminders.provider</source>
+        <target>الإرسال من خلال</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.provider_help" resname="whatsapp_reminders.provider_help">
+        <source>whatsapp_reminders.provider_help</source>
+        <target>رقم واتساب للأعمال الخاص بك، مباشرة عبر ميتا أو من حسابك في عربي بوت.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.token" resname="whatsapp_reminders.token">
+        <source>whatsapp_reminders.token</source>
+        <target>رمز الوصول</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.token_help" resname="whatsapp_reminders.token_help">
+        <source>whatsapp_reminders.token_help</source>
+        <target>الرمز الدائم لمستخدم النظام لدى ميتا، أو مفتاح إرسال من عربي بوت. لن يظهر مرة أخرى، واترك الخانة فارغة للإبقاء على المحفوظ.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.phone_number_id" resname="whatsapp_reminders.phone_number_id">
+        <source>whatsapp_reminders.phone_number_id</source>
+        <target>معرّف رقم الهاتف</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.phone_number_id_help" resname="whatsapp_reminders.phone_number_id_help">
+        <source>whatsapp_reminders.phone_number_id_help</source>
+        <target>لميتا فقط: معرّف الرقم في مدير واتساب، وليس الرقم نفسه.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.template" resname="whatsapp_reminders.template">
+        <source>whatsapp_reminders.template</source>
+        <target>اسم القالب</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.template_help" resname="whatsapp_reminders.template_help">
+        <source>whatsapp_reminders.template_help</source>
+        <target>قالب وافقت عليه ميتا وفيه متغيران: اسم الشخص والتذكير.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.template_language" resname="whatsapp_reminders.template_language">
+        <source>whatsapp_reminders.template_language</source>
+        <target>لغة القالب</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.template_language_help" resname="whatsapp_reminders.template_language_help">
+        <source>whatsapp_reminders.template_language_help</source>
+        <target>رمزها كما وافقت عليه ميتا: en أو en_US أو ar. تُكتب التذكيرات بهذه اللغة.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.timer_hours" resname="whatsapp_reminders.timer_hours">
+        <source>whatsapp_reminders.timer_hours</source>
+        <target>عدد الساعات قبل التذكير بمؤقت يعمل</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.timer_hours_help" resname="whatsapp_reminders.timer_hours_help">
+        <source>whatsapp_reminders.timer_hours_help</source>
+        <target>يصل تذكير واحد عن كل مؤقت.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.day_hour" resname="whatsapp_reminders.day_hour">
+        <source>whatsapp_reminders.day_hour</source>
+        <target>ساعة التذكير بيوم بلا وقت مسجّل</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.day_hour_help" resname="whatsapp_reminders.day_hour_help">
+        <source>whatsapp_reminders.day_hour_help</source>
+        <target>من 7 إلى 21 بتوقيت كل شخص، في يوم العمل التالي.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.weekdays" resname="whatsapp_reminders.weekdays">
+        <source>whatsapp_reminders.weekdays</source>
+        <target>أيام العمل</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.weekdays_help" resname="whatsapp_reminders.weekdays_help">
+        <source>whatsapp_reminders.weekdays_help</source>
+        <target>لمن ليس له عقد عمل في Kimai، أما الباقون فيُعتمد عقدهم.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.number" resname="whatsapp_reminders.number">
+        <source>whatsapp_reminders.number</source>
+        <target>رقم واتساب</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.number_help" resname="whatsapp_reminders.number_help">
+        <source>whatsapp_reminders.number_help</source>
+        <target>مع رمز الدولة، مثل ‎+20 100 123 4567. تصل التذكيرات بين 7:00 و22:00 بتوقيتك.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.number_wrong" resname="whatsapp_reminders.number_wrong">
+        <source>whatsapp_reminders.number_wrong</source>
+        <target>اكتب الرقم كاملًا مع رمز الدولة، مثل ‎+20 100 123 4567.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.timer" resname="whatsapp_reminders.timer">
+        <source>whatsapp_reminders.timer</source>
+        <target>ذكّرني على واتساب بمؤقت تركته يعمل</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.timer_help" resname="whatsapp_reminders.timer_help">
+        <source>whatsapp_reminders.timer_help</source>
+        <target>مرة واحدة لكل مؤقت، عندما يعمل أطول من المعتاد.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.day" resname="whatsapp_reminders.day">
+        <source>whatsapp_reminders.day</source>
+        <target>ذكّرني على واتساب بيوم عمل لم أسجّل فيه وقتًا</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.day_help" resname="whatsapp_reminders.day_help">
+        <source>whatsapp_reminders.day_help</source>
+        <target>مرة واحدة، في يوم العمل التالي.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.message.timer" resname="whatsapp_reminders.message.timer">
+        <source>whatsapp_reminders.message.timer</source>
+        <target>المؤقت يعمل منذ %duration% ساعة (%work%). أوقفه أو صحّحه إن كنت قد نسيته.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.message.day" resname="whatsapp_reminders.message.day">
+        <source>whatsapp_reminders.message.day</source>
+        <target>لم يُسجَّل أي وقت في %date%. أضفه ما دمت تتذكره.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.message.test" resname="whatsapp_reminders.message.test">
+        <source>whatsapp_reminders.message.test</source>
+        <target>هذه رسالة تجريبية. ستصل تذكيرات Kimai إلى هنا.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,9 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+        public: false
+
+    KimaiPlugin\WhatsappRemindersBundle\:
+        resource: '../../*'
+        exclude: '../../{Resources,DependencyInjection,tests,WhatsappRemindersBundle.php,Reminder/Number.php,Reminder/Outcome.php}'

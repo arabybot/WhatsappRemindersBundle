@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="en" datatype="plaintext" original="messages.en.xlf">
+    <body>
+      <trans-unit id="whatsapp_reminders.title" resname="whatsapp_reminders.title">
+        <source>whatsapp_reminders.title</source>
+        <target>WhatsApp reminders</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.provider" resname="whatsapp_reminders.provider">
+        <source>whatsapp_reminders.provider</source>
+        <target>Send through</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.provider_help" resname="whatsapp_reminders.provider_help">
+        <source>whatsapp_reminders.provider_help</source>
+        <target>Your own WhatsApp Business number, at Meta directly or in your ArabyBot account.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.token" resname="whatsapp_reminders.token">
+        <source>whatsapp_reminders.token</source>
+        <target>Access token</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.token_help" resname="whatsapp_reminders.token_help">
+        <source>whatsapp_reminders.token_help</source>
+        <target>The permanent token of a system user at Meta, or a send key from ArabyBot. It is not shown again. Leave the field empty to keep the saved one.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.phone_number_id" resname="whatsapp_reminders.phone_number_id">
+        <source>whatsapp_reminders.phone_number_id</source>
+        <target>Phone number ID</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.phone_number_id_help" resname="whatsapp_reminders.phone_number_id_help">
+        <source>whatsapp_reminders.phone_number_id_help</source>
+        <target>Only for Meta: the ID of the number in WhatsApp Manager, not the number itself.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.template" resname="whatsapp_reminders.template">
+        <source>whatsapp_reminders.template</source>
+        <target>Template name</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.template_help" resname="whatsapp_reminders.template_help">
+        <source>whatsapp_reminders.template_help</source>
+        <target>A template that Meta approved, with two variables: the person's name and the reminder.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.template_language" resname="whatsapp_reminders.template_language">
+        <source>whatsapp_reminders.template_language</source>
+        <target>Template language</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.template_language_help" resname="whatsapp_reminders.template_language_help">
+        <source>whatsapp_reminders.template_language_help</source>
+        <target>Its code, as it was approved: en, en_US, de, ar. The reminders are written in this language.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.timer_hours" resname="whatsapp_reminders.timer_hours">
+        <source>whatsapp_reminders.timer_hours</source>
+        <target>Hours before a running timer is mentioned</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.timer_hours_help" resname="whatsapp_reminders.timer_hours_help">
+        <source>whatsapp_reminders.timer_hours_help</source>
+        <target>Each timer is mentioned once.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.day_hour" resname="whatsapp_reminders.day_hour">
+        <source>whatsapp_reminders.day_hour</source>
+        <target>Hour of the reminder about an empty day</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.day_hour_help" resname="whatsapp_reminders.day_hour_help">
+        <source>whatsapp_reminders.day_hour_help</source>
+        <target>From 7 to 21, in each person's own time zone, on the next working day.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.weekdays" resname="whatsapp_reminders.weekdays">
+        <source>whatsapp_reminders.weekdays</source>
+        <target>Working days</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.weekdays_help" resname="whatsapp_reminders.weekdays_help">
+        <source>whatsapp_reminders.weekdays_help</source>
+        <target>For people without a contract in Kimai. For the others, the contract decides.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.number" resname="whatsapp_reminders.number">
+        <source>whatsapp_reminders.number</source>
+        <target>WhatsApp number</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.number_help" resname="whatsapp_reminders.number_help">
+        <source>whatsapp_reminders.number_help</source>
+        <target>With the country code, such as +49 151 23456789. Reminders arrive between 7:00 and 22:00 in your time zone.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.number_wrong" resname="whatsapp_reminders.number_wrong">
+        <source>whatsapp_reminders.number_wrong</source>
+        <target>Write the whole number with the country code, such as +49 151 23456789.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.timer" resname="whatsapp_reminders.timer">
+        <source>whatsapp_reminders.timer</source>
+        <target>Remind me on WhatsApp of a timer I left running</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.timer_help" resname="whatsapp_reminders.timer_help">
+        <source>whatsapp_reminders.timer_help</source>
+        <target>Once for each timer, when it has run for longer than usual.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.day" resname="whatsapp_reminders.day">
+        <source>whatsapp_reminders.day</source>
+        <target>Remind me on WhatsApp of a working day without time</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.day_help" resname="whatsapp_reminders.day_help">
+        <source>whatsapp_reminders.day_help</source>
+        <target>Once, on the next working day.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.message.timer" resname="whatsapp_reminders.message.timer">
+        <source>whatsapp_reminders.message.timer</source>
+        <target>your timer has been running for %duration% hours (%work%). Stop it or correct it if you forgot it.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.message.day" resname="whatsapp_reminders.message.day">
+        <source>whatsapp_reminders.message.day</source>
+        <target>no time was recorded on %date%. Please add it while you still remember.</target>
+      </trans-unit>
+      <trans-unit id="whatsapp_reminders.message.test" resname="whatsapp_reminders.message.test">
+        <source>whatsapp_reminders.message.test</source>
+        <target>this is a test. Reminders from Kimai will arrive here.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
