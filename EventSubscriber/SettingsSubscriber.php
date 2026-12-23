@@ -31,7 +31,7 @@ final class SettingsSubscriber implements EventSubscriberInterface
 
     public function onSettings(SystemConfigurationEvent $event): void
     {
-        $event->addConfiguration((new SystemConfiguration('whatsapp_reminders'))
+        $section = (new SystemConfiguration('whatsapp_reminders'))
             ->setTranslation('whatsapp_reminders.title')
             ->setTranslationDomain('messages')
             ->setConfiguration([
@@ -47,8 +47,9 @@ final class SettingsSubscriber implements EventSubscriberInterface
                 self::field('timer_hours', IntegerType::class, new Range(min: 1, max: 240)),
                 self::field('day_hour', IntegerType::class, new Range(min: 7, max: 21)),
                 self::field('weekdays', WeekDaysType::class),
-            ])
-        );
+            ]);
+
+        $event->addConfiguration($section);
     }
 
     /**
