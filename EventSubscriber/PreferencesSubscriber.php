@@ -38,6 +38,9 @@ final class PreferencesSubscriber implements EventSubscriberInterface
             }
         }));
 
+        // Read from left to right in every language, and with the right keyboard on a phone.
+        $number->setOptions($number->getOptions() + ['attr' => ['dir' => 'ltr', 'inputmode' => 'tel', 'autocomplete' => 'tel']]);
+
         $event->addPreference($number);
         $event->addPreference(self::preference(Reminders::TIMER, 'timer', false, YesNoType::class, 2));
         $event->addPreference(self::preference(Reminders::DAY, 'day', false, YesNoType::class, 3));

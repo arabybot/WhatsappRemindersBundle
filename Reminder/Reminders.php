@@ -149,7 +149,7 @@ final class Reminders
             $entry->getProject()?->getCustomer()?->getName(),
             $entry->getProject()?->getName(),
             $entry->getActivity()?->getName(),
-        ]));
+        ], static fn (?string $name): bool => $name !== null && $name !== ''));
     }
 
     /**
@@ -159,8 +159,6 @@ final class Reminders
      */
     private function text(string $name, array $values = []): string
     {
-        $language = (string) $this->configuration->find('whatsapp_reminders.template_language');
-
-        return $this->translator->trans('whatsapp_reminders.message.' . $name, $values, 'messages', substr($language, 0, 2) ?: 'en');
+        return $this->translator->trans('whatsapp_reminders.message.' . $name, $values, 'messages', substr($this->sender->language(), 0, 2));
     }
 }

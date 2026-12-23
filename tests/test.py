@@ -75,11 +75,11 @@ with browser() as playwright:
     # A person's own choices.
     sara = Kimai(base, site, playwright, name='sara')
     clock('sara', 12)
-    page = sara.write('/profile/sara/prefs', whatsapp_number='0100 123 4567', whatsapp_timer=True, whatsapp_day=False)
+    page = sara.choose('0100 123 4567', timer=True, day=False)
     ok('a number without its country is refused', 'whole number with the country code' in page, page)
-    page = sara.write('/profile/sara/prefs', whatsapp_number='+٢٠ ١٠٠ ١٢٣ ٤٥٦٧', whatsapp_timer=True, whatsapp_day=False)
+    page = sara.choose('+٢٠ ١٠٠ ١٢٣ ٤٥٦٧', timer=True, day=False)
     sara.open('/profile/sara/prefs')
-    ok('Arabic digits are read', sara.field('whatsapp_number').input_value() == '+٢٠ ١٠٠ ١٢٣ ٤٥٦٧' and sara.field('whatsapp_timer').is_checked() and not sara.field('whatsapp_day').is_checked(), page)
+    ok('Arabic digits are read', sara.choice('number').input_value() == '+٢٠ ١٠٠ ١٢٣ ٤٥٦٧' and sara.choice('timer').is_checked() and not sara.choice('day').is_checked(), page)
     ok('the fields have their texts', 'Remind me on WhatsApp of a timer' in sara.text() and 'whatsapp_reminders.' not in sara.text(), sara.text())
 
     # A timer that was left running.

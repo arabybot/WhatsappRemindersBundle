@@ -40,6 +40,16 @@ final class Sender
     }
 
     /**
+     * @return string the language of the template, as it is named at Meta
+     */
+    public function language(): string
+    {
+        $written = $this->setting('template_language');
+
+        return $written !== '' ? $written : 'en';
+    }
+
+    /**
      * @return string what is missing in the settings, or nothing
      */
     public function missing(): string
@@ -70,7 +80,7 @@ final class Sender
             return $text === '' ? '-' : mb_substr($text, 0, 500);
         }, $variables);
         $template = $this->setting('template');
-        $language = $this->setting('template_language') ?: 'en';
+        $language = $this->language();
 
         if ($this->setting('provider') === 'arabybot') {
             $name = 'ArabyBot';
@@ -119,7 +129,7 @@ final class Sender
             return Outcome::Sent;
         }
 
-        $error = \is_array($said) ? ($said['error']['message'] ?? '') : '';
+        $error = \is_array($said) && \is_array($said['error'] ?? null) ? ($said['error']['message'] ?? '') : '';
         // Meta repeats the token in some errors.
         $error = str_replace($this->token(), '…', \is_string($error) ? $error : '');
         $this->reason = trim(\sprintf('%s answered HTTP %d. %s', $name, $status, mb_substr((string) preg_replace('/\s+/u', ' ', $error), 0, 300)));
@@ -129,7 +139,9 @@ final class Sender
 
     private function token(): string
     {
-        return trim($this->environmentToken ?? '') ?: $this->setting('token');
+        $kept = trim($this->environmentToken ?? '');
+
+        return $kept !== '' ? $kept : $this->setting('token');
     }
 
     private function setting(string $name): string

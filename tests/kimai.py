@@ -44,10 +44,20 @@ class Kimai:
     def settings(self, **values):
         return self.write('/admin/system-config/', **{'whatsapp_reminders.' + name: value for name, value in values.items()})
 
-    def field(self, name):
-        """The box of one of those fields."""
-        full = self.page.evaluate('''name => [...document.querySelectorAll('input[type=hidden]')].find(i => i.value === name).name''', name)
-        return self.page.locator(f'[name="{full.replace("[name]", "[value]")}"]')
+    def choice(self, name):
+        """The field of a person's own number, timer or day in the open preferences."""
+        number = self.page.locator('input[autocomplete=tel]')
+        ours = self.page.locator('fieldset', has=number).locator('input[type=checkbox]')
+        return {'number': number, 'timer': ours.nth(0), 'day': ours.nth(1)}[name]
+
+    def choose(self, number, timer, day):
+        self.open(f'/profile/{self.name}/prefs')
+        self.choice('number').fill(number)
+        self.choice('timer').set_checked(timer, force=True)
+        self.choice('day').set_checked(day, force=True)
+        self.page.locator('form:has(input[autocomplete=tel]) input[type=submit]').click()
+        self.page.wait_for_load_state()
+        return self.text()
 
     def console(self, *command):
         done = subprocess.run(['php', 'bin/console', *command, '--env=prod', '--no-ansi'], cwd=self.folder, capture_output=True, text=True)

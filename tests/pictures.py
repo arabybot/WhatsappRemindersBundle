@@ -14,8 +14,8 @@ with browser() as playwright:
     person = Kimai(base, site, playwright, name='sara', viewport={'width': 1280, 'height': 900}, device_scale_factor=1.5)
     for language, name in (('en', 'choices'), ('ar', 'choices-ar')):
         person.language = language
-        person.write('/profile/sara/prefs', whatsapp_number='+20 100 123 4567', whatsapp_timer=True, whatsapp_day=True)
+        person.choose('+20 100 123 4567', timer=True, day=True)
         person.open('/profile/sara/prefs')
-        person.field('whatsapp_day').scroll_into_view_if_needed()
+        person.choice('day').scroll_into_view_if_needed()
         person.page.wait_for_timeout(500)
         person.page.screenshot(path=f'{pictures}/{name}.png')
