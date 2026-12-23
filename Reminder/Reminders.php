@@ -137,7 +137,8 @@ final class Reminders
         $this->memory->note($key, $outcome);
 
         if ($outcome !== Outcome::Sent) {
-            $this->logger->warning('WhatsApp reminder to {number}: {reason}', ['number' => Number::hidden($number), 'reason' => $this->sender->reason()]);
+            // Kimai writes nothing below an error in its log.
+            $this->logger->error('WhatsApp reminder to {number}: {reason}', ['number' => Number::hidden($number), 'reason' => $this->sender->reason()]);
         }
 
         return $outcome === Outcome::Sent;

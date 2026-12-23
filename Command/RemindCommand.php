@@ -46,7 +46,7 @@ final class RemindCommand extends Command
         $name = $input->getOption('test');
 
         if (\is_string($name)) {
-            $user = $this->users->findOneBy(['username' => $name]);
+            $user = $this->users->findOneBy(['username' => $name, 'enabled' => true]);
             $reason = $user === null ? 'There is no user with this name.' : $this->reminders->test($user);
 
             if ($reason !== '') {
