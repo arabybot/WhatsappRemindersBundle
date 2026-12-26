@@ -17,7 +17,12 @@ class Api(http.server.BaseHTTPRequestHandler):
         if answer == 'silence':
             self.close_connection = True
             return
-        said = {'messages': [{'id': 'wamid.1'}]} if answer in ('200', '202') else {'error': {'message': 'Refused for ' + self.headers['Authorization'], 'code': 132001}}
+        if answer in ('200', '202'):
+            said = {'messages': [{'id': 'wamid.1'}]}
+        elif self.path == '/messages/template':
+            said = {'success': False, 'error_code': 'TEMPLATE_NOT_FOUND', 'message': 'القالب غير موجود', 'message_en': 'No such template for ' + self.headers['Authorization']}
+        else:
+            said = {'error': {'message': 'Refused for ' + self.headers['Authorization'], 'code': 132001}}
         data = json.dumps(said).encode()
         self.send_response(int(answer))
         self.send_header('Content-Type', 'application/json')

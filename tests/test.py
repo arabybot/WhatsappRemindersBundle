@@ -174,7 +174,7 @@ with browser() as playwright:
        and one['body'] == {'to': '4915123456789', 'template': 'my_reminder', 'language': 'ar', 'variables': ['omar', 'هذه رسالة تجريبية. ستصل تذكيرات Kimai إلى هنا.']}, [said, one])
     answer('404')
     said = admin.console(RUN, '--test=omar')
-    ok('that says why it failed', 'ArabyBot answered HTTP 404.' in said and 'abk_from' not in said, said)
+    ok('that says why it failed', 'ArabyBot answered HTTP 404. No such template for Bearer …' in said and 'abk_from' not in said, said)
     answer('202')
     ok('and when it is not known', 'does not know whether the message arrived' in admin.console(RUN, '--test=omar'))
     ok('no number, no test', 'no WhatsApp number' in admin.console(RUN, '--test=admin') and 'no user with this name' in admin.console(RUN, '--test=nobody'))

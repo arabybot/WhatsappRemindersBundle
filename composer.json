@@ -3,7 +3,7 @@
     "description": "Reminds people on WhatsApp of a timer they left running and of a working day without recorded time.",
     "homepage": "https://arabybot.com/",
     "type": "kimai-plugin",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "keywords": ["kimai", "kimai-plugin", "whatsapp", "reminder", "notification"],
     "license": "MIT",
     "authors": [{"name": "ArabyBot", "email": "support@arabybot.com", "homepage": "https://arabybot.com/"}],

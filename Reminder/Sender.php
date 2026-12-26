@@ -129,7 +129,8 @@ final class Sender
             return Outcome::Sent;
         }
 
-        $error = \is_array($said) && \is_array($said['error'] ?? null) ? ($said['error']['message'] ?? '') : '';
+        $said = \is_array($said) ? $said : [];
+        $error = $name === 'Meta' ? (\is_array($said['error'] ?? null) ? ($said['error']['message'] ?? '') : '') : ($said['message_en'] ?? $said['message'] ?? $said['error_code'] ?? '');
         // Meta repeats the token in some errors.
         $error = str_replace($this->token(), '…', \is_string($error) ? $error : '');
         $this->reason = trim(\sprintf('%s answered HTTP %d. %s', $name, $status, mb_substr((string) preg_replace('/\s+/u', ' ', $error), 0, 300)));

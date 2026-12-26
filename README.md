@@ -30,11 +30,11 @@ Put it in `var/plugins`:
 
 ```bash
 cd /path/to/kimai/
-git clone -b 1.0.0 --depth 1 https://github.com/arabybot/WhatsappRemindersBundle.git var/plugins/WhatsappRemindersBundle
+git clone -b 1.0.1 --depth 1 https://github.com/arabybot/WhatsappRemindersBundle.git var/plugins/WhatsappRemindersBundle
 bin/console kimai:reload --env=prod
 ```
 
-Without git, download `WhatsappRemindersBundle-1.0.0.zip` from the [releases](https://github.com/arabybot/WhatsappRemindersBundle/releases), unpack it there and run the last line.
+Without git, download `WhatsappRemindersBundle-1.0.1.zip` from the [releases](https://github.com/arabybot/WhatsappRemindersBundle/releases), unpack it there and run the last line.
 
 Then have it look every fifteen minutes, with a cronjob of the user that runs Kimai:
 
